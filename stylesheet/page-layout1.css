@@ -1,0 +1,63 @@
+<style>
+            *{
+                box-sizing: border-box;
+            }
+            .color{
+                background-color: beige;
+            }
+            
+            .nav{
+                text-align: center;
+            }
+            .link{
+                 padding-left: 40%;
+                 background-color: black;
+                 height: 70px;
+                 
+            }
+            .list{
+                list-style-type: none;
+                display: inline;
+            margin-bottom: 10px;
+            
+                
+            }
+            .list a{
+                   float: left;
+                   display: inline;
+                   padding: 2px;
+                   color: white;
+                   padding-left: 20px;
+                   font-size: 20px;
+                   text-decoration: none;
+            }
+            .content{
+                margin-top: 100px;
+            }
+            .cnt{
+                display: inline-block;
+                  margin: 30px;
+            background-color: white;
+            }
+            i{
+                font-size: 40px;
+                text-align: center;
+                margin-left: 100px;
+                background-color: palevioletred;
+                padding:5px;
+                border-radius: 10px;
+            }
+            .list a:hover{
+                      font-size: 30px;
+                      text-decoration: underline;
+                      color: blanchedalmond;
+            }
+            .button:hover{
+                
+                font-size: 30px;
+                color: antiquewhite;
+            }
+            .btn:hover{
+                font-size: 40px;
+            }
+        </style>

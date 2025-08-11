@@ -1,0 +1,40 @@
+<style>
+            *{
+                box-sizing: border-box;
+            }
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+            }
+         .header{
+            background-color: gray;
+            padding: 15px;
+            color: white;
+         }
+         .column{
+            float: left;
+            padding: 25px;
+         }
+         .menu{
+            width: 400px;
+         }
+         .content{
+            width: 400px;
+         }
+         .menu ul{
+            list-style-type: none;
+         }
+         .menu li{
+            background-color: blue;
+            padding: 10px;
+            margin: 5px;
+         }
+         .footer{
+            margin-top: 300px;
+            background-color: grey;
+            padding: 40px;
+            color: white;
+         }
+         .menu li:hover{
+            background-color:blueviolet;
+         }
+        </style>

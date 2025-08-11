@@ -1,0 +1,52 @@
+<style>
+     *{
+        box-sizing: border-box;
+     }
+     .img{
+        position: relative;
+     }
+     .elementlist{
+        position: absolute;
+        left: 0;
+        top: 0;
+     }
+     ul{
+        list-style-type: none;
+        overflow: auto;
+        background-color: black;
+        margin-left: 10px;
+     }
+     .list{
+        text-decoration: none;
+        
+     }
+     li{
+        text-decoration: none;
+        float: left;
+       padding: 10px;
+     }
+     li a{
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 10px;
+        padding-left: 10px;
+     }
+     li:hover{
+        background-color: grey;
+     }
+     .content{
+        text-align: center;
+     }
+     .divcontent{
+        position: absolute;
+        top: 300px;
+        left: 250px;
+        color: white;
+        width: 50%;
+     }
+     .button{
+        padding: 10px;
+
+     }
+        </style>
